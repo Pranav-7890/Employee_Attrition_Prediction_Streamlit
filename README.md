@@ -12,6 +12,9 @@ Employee attrition poses significant costs to organizations in recruitment and o
 ## Github Repository Link
 https://github.com/Pranav-7890/Employee_Attrition_Prediction_Streamlit
 
+## Streamlit App Link
+https://pranav-employee-attrition-prediction.streamlit.app
+
 ## Models Used & Evaluation Metrics
 
 | ML Model Name | Accuracy | AUC | Precision | Recall | F1 | MCC |
