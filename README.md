@@ -10,7 +10,7 @@ Employee attrition poses significant costs to organizations in recruitment and o
 - **Target Variable:** `Attrition` (1 = Yes, 0 = No)
 
 ## Github Repository Link
-`[INSERT YOUR GITHUB REPO URL HERE]`
+https://github.com/Pranav-7890/Employee_Attrition_Prediction_Streamlit
 
 ## Models Used & Evaluation Metrics
 
